@@ -323,7 +323,7 @@
                 <span class="font-mono text-xs text-slate-400">Prazo médio: 24–48h</span>
                 <button
                   type="button"
-                  data-select-service="Vitrificação Cerâmica 9H"
+                  data-select-service="Vitrificação Cerâmica"
                   class="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 hover:text-sky-300 transition-colors"
                 >
                   <span>Orçar serviço</span>
@@ -445,7 +445,7 @@
                 <span class="font-mono text-xs text-slate-400">Prazo médio: 6–8 horas</span>
                 <button
                   type="button"
-                  data-select-service="Higienização Interna Premium"
+                  data-select-service="Higienização Interna"
                   class="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 hover:text-sky-300 transition-colors"
                 >
                   <span>Orçar serviço</span>
@@ -655,71 +655,106 @@
               </div>
 
               <form id="quote-form" class="space-y-5" novalidate>
-                <!-- Nome -->
-                <div>
-                  <label for="nome" class="block text-sm font-medium text-slate-200 mb-2">
-                    Nome completo <span class="text-cobalt-400">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="nome"
-                    name="nome"
-                    required
-                    autocomplete="name"
-                    placeholder="Ex: Matheus Vinicius"
-                    class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
-                  />
-                  <p id="error-nome" class="hidden mt-1.5 text-xs text-rose-400">Por favor, informe seu nome.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <!-- Nome -->
+                  <div>
+                    <label for="nome" class="block text-sm font-medium text-slate-200 mb-2">
+                      Nome <span class="text-cobalt-400">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="nome"
+                      name="nome"
+                      required
+                      autocomplete="name"
+                      placeholder="Ex: Matheus Vinicius"
+                      class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                    />
+                    <p id="error-nome" class="hidden mt-1.5 text-xs text-rose-400">Por favor, informe seu nome.</p>
+                  </div>
+
+                  <!-- WhatsApp -->
+                  <div>
+                    <label for="whatsapp" class="block text-sm font-medium text-slate-200 mb-2">
+                      WhatsApp <span class="text-cobalt-400">*</span>
+                    </label>
+                    <input
+                      type="tel"
+                      id="whatsapp"
+                      name="whatsapp"
+                      required
+                      inputmode="numeric"
+                      autocomplete="tel"
+                      maxlength="15"
+                      placeholder="(11) 99999-9999"
+                      class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                    />
+                    <p id="error-whatsapp" class="hidden mt-1.5 text-xs text-rose-400">Informe um número de WhatsApp válido com DDD.</p>
+                  </div>
                 </div>
 
-                <!-- WhatsApp -->
-                <div>
-                  <label for="whatsapp" class="block text-sm font-medium text-slate-200 mb-2">
-                    WhatsApp <span class="text-cobalt-400">*</span>
-                  </label>
-                  <input
-                    type="tel"
-                    id="whatsapp"
-                    name="whatsapp"
-                    required
-                    inputmode="numeric"
-                    autocomplete="tel"
-                    maxlength="15"
-                    placeholder="(11) 99999-9999"
-                    class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
-                  />
-                  <p id="error-whatsapp" class="hidden mt-1.5 text-xs text-rose-400">Informe um número de WhatsApp válido com DDD.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <!-- Veículo -->
+                  <div>
+                    <label for="veiculo" class="block text-sm font-medium text-slate-200 mb-2">
+                      Veículo <span class="text-cobalt-400">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      id="veiculo"
+                      name="veiculo"
+                      required
+                      placeholder="Ex: BMW 320i 2023 Preta"
+                      class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                    />
+                    <p id="error-veiculo" class="hidden mt-1.5 text-xs text-rose-400">Informe o modelo do seu veículo.</p>
+                  </div>
+
+                  <!-- Serviço -->
+                  <div>
+                    <label for="servico" class="block text-sm font-medium text-slate-200 mb-2">
+                      Serviço <span class="text-cobalt-400">*</span>
+                    </label>
+                    <select
+                      id="servico"
+                      name="servico"
+                      required
+                      class="custom-select w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 pr-11 text-sm text-white focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                    >
+                      <option value="" disabled selected class="text-slate-500">Selecione o serviço...</option>
+                      <option value="Lavagem Detalhada">Lavagem Detalhada</option>
+                      <option value="Higienização Interna">Higienização Interna</option>
+                      <option value="Polimento Técnico">Polimento Técnico</option>
+                      <option value="Vitrificação Cerâmica">Vitrificação Cerâmica</option>
+                      <option value="PPF Frontal">PPF Frontal</option>
+                    </select>
+                    <p id="error-servico" class="hidden mt-1.5 text-xs text-rose-400">Selecione o serviço desejado.</p>
+                  </div>
                 </div>
 
-                <!-- Tipo de Serviço -->
+                <!-- Observações -->
                 <div>
-                  <label for="servico" class="block text-sm font-medium text-slate-200 mb-2">
-                    Tipo de Serviço <span class="text-cobalt-400">*</span>
+                  <label for="observacoes" class="block text-sm font-medium text-slate-200 mb-2">
+                    Observações <span class="text-xs font-normal text-slate-500">(opcional)</span>
                   </label>
-                  <select
-                    id="servico"
-                    name="servico"
-                    required
-                    class="custom-select w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 pr-11 text-sm text-white focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
-                  >
-                    <option value="" disabled selected class="text-slate-500">Selecione o serviço desejado...</option>
-                    <option value="Vitrificação Cerâmica 9H">Vitrificação Cerâmica 9H</option>
-                    <option value="Polimento Técnico">Polimento Técnico</option>
-                    <option value="Higienização Interna Premium">Higienização Interna Premium</option>
-                    <option value="Combo Completo (Polimento + Vitrificação)">Combo Completo (Polimento + Vitrificação)</option>
-                    <option value="Avaliação Personalizada">Outro / Avaliação Personalizada</option>
-                  </select>
-                  <p id="error-servico" class="hidden mt-1.5 text-xs text-rose-400">Selecione o tipo de serviço para continuar.</p>
+                  <textarea
+                    id="observacoes"
+                    name="observacoes"
+                    rows="3"
+                    placeholder="Conte detalhes sobre o estado do veículo, riscos, manchas ou melhor horário para atendimento..."
+                    class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all resize-y"
+                  ></textarea>
                 </div>
 
                 <!-- Submit -->
                 <div class="pt-2">
                   <button
+                    id="submit-btn"
                     type="submit"
-                    class="w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-base px-6 py-4 transition-all shadow-blue-glow hover:-translate-y-0.5 ring-1 ring-cobalt-400/40"
+                    class="w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 disabled:opacity-65 disabled:cursor-not-allowed disabled:hover:translate-y-0 text-white font-semibold text-base px-6 py-4 transition-all shadow-blue-glow hover:-translate-y-0.5 ring-1 ring-cobalt-400/40"
                   >
-                    <span>Enviar Pedido de Orçamento</span>
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <span id="submit-btn-text">Enviar Pedido de Orçamento</span>
+                    <svg id="submit-btn-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <line x1="22" y1="2" x2="11" y2="13" />
                       <polygon points="22 2 15 22 11 13 2 9 22 2" />
                     </svg>
@@ -731,30 +766,34 @@
               </form>
 
               <!-- Form Confirmation Feedback -->
-              <div id="form-success" class="hidden mt-6 rounded-xl border border-cobalt-500/40 bg-cobalt-500/10 p-5">
+              <div id="form-success" class="hidden mt-6 rounded-xl border border-emerald-500/40 bg-emerald-500/10 p-5" role="status" aria-live="polite">
                 <div class="flex items-start gap-3.5">
-                  <span class="w-8 h-8 rounded-full bg-cobalt-600/30 border border-cobalt-400/40 flex items-center justify-center text-sky-300 shrink-0 mt-0.5">
+                  <span class="w-8 h-8 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-300 shrink-0 mt-0.5">
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="20 6 9 17 4 12" />
                     </svg>
                   </span>
                   <div class="flex-1">
-                    <h4 class="font-display font-bold text-white text-base">Orçamento pronto para envio!</h4>
+                    <h4 class="font-display font-bold text-white text-base">Orçamento enviado com sucesso!</h4>
                     <p id="success-summary" class="text-sm text-slate-300 mt-1 leading-relaxed"></p>
-                    <a
-                      id="success-wa-link"
-                      href="#"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="mt-4 inline-flex items-center gap-2 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white text-sm font-semibold px-4 py-2.5 transition-colors"
-                    >
-                      <span>Abrir conversa no WhatsApp</span>
-                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-                        <polyline points="15 3 21 3 21 9" />
-                        <line x1="10" y1="14" x2="21" y2="3" />
-                      </svg>
-                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Form Error Feedback -->
+              <div id="form-error" class="hidden mt-6 rounded-xl border border-rose-500/40 bg-rose-500/10 p-5" role="alert">
+                <div class="flex items-start gap-3.5">
+                  <span class="w-8 h-8 rounded-full bg-rose-500/20 border border-rose-400/40 flex items-center justify-center text-rose-300 shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                  </span>
+                  <div class="flex-1">
+                    <h4 class="font-display font-bold text-white text-base">Não foi possível enviar sua solicitação</h4>
+                    <p id="error-summary" class="text-sm text-slate-300 mt-1 leading-relaxed">
+                      Verifique sua conexão e tente novamente, ou entre em contato diretamente pelo botão do WhatsApp.
+                    </p>
                   </div>
                 </div>
               </div>
@@ -865,20 +904,30 @@
       e.target.value = digits;
     });
 
-    // Quote Form Validation & WhatsApp Integration
+    // Endpoint Google Apps Script para recebimento dos orçamentos
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbytClZKaIgA_VNxG9mavsiAilz5hpGbfVZWKxLebUTENFVNIrY-aEJDaKyPGnMXpbq4Tw/exec';
+
+    // Quote Form Validation & Fetch POST Submission (JSON como texto simples, sem headers extras de CORS)
     const form = document.getElementById('quote-form');
     const nomeInput = document.getElementById('nome');
+    const veiculoInput = document.getElementById('veiculo');
+    const observacoesInput = document.getElementById('observacoes');
+    const submitBtn = document.getElementById('submit-btn');
+    const submitBtnText = document.getElementById('submit-btn-text');
+    const submitBtnIcon = document.getElementById('submit-btn-icon');
     const successBox = document.getElementById('form-success');
     const successSummary = document.getElementById('success-summary');
-    const successWaLink = document.getElementById('success-wa-link');
+    const errorBox = document.getElementById('form-error');
 
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       const nome = nomeInput.value.trim();
       const whatsapp = whatsappInput.value.trim();
       const digitsOnly = whatsapp.replace(/\D/g, '');
+      const veiculo = veiculoInput.value.trim();
       const servico = servicoSelect.value;
+      const observacoes = observacoesInput.value.trim();
 
       let isValid = true;
 
@@ -896,6 +945,13 @@
         document.getElementById('error-whatsapp').classList.add('hidden');
       }
 
+      if (veiculo.length < 2) {
+        document.getElementById('error-veiculo').classList.remove('hidden');
+        isValid = false;
+      } else {
+        document.getElementById('error-veiculo').classList.add('hidden');
+      }
+
       if (!servico) {
         document.getElementById('error-servico').classList.remove('hidden');
         isValid = false;
@@ -905,13 +961,41 @@
 
       if (!isValid) return;
 
-      const message = `Olá, equipe Apex Detail! Meu nome é ${nome} (WhatsApp: ${whatsapp}) e gostaria de um orçamento para: ${servico}.`;
-      const waUrl = `https://wa.me/${STUDIO_WHATSAPP}?text=${encodeURIComponent(message)}`;
+      successBox.classList.add('hidden');
+      errorBox.classList.add('hidden');
 
-      successSummary.textContent = `${nome}, recebemos seu interesse em "${servico}". Clique abaixo para finalizar o envio direto no WhatsApp do estúdio.`;
-      successWaLink.href = waUrl;
-      successBox.classList.remove('hidden');
-      successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      submitBtn.disabled = true;
+      submitBtnText.textContent = 'Enviando...';
+      submitBtnIcon.classList.add('hidden');
+
+      try {
+        const response = await fetch(GOOGLE_SCRIPT_URL, {
+          method: 'POST',
+          body: JSON.stringify({
+            nome,
+            whatsapp,
+            veiculo,
+            servico,
+            observacoes,
+          }),
+        });
+
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+
+        successSummary.textContent = `Obrigado, ${nome}! Recebemos seu pedido de "${servico}" para o veículo ${veiculo}. Nossa equipe entrará em contato pelo WhatsApp em breve.`;
+        successBox.classList.remove('hidden');
+        form.reset();
+        successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } catch (err) {
+        errorBox.classList.remove('hidden');
+        errorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      } finally {
+        submitBtn.disabled = false;
+        submitBtnText.textContent = 'Enviar Pedido de Orçamento';
+        submitBtnIcon.classList.remove('hidden');
+      }
     });
 
     // Scroll Reveal Observer

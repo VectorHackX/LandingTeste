@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Detail | Estética Automotiva de Alto Padrão</title>
+  <meta name="description" content="Estética automotiva especializada em vitrificação cerâmica 9H, polimento técnico e higienização interna premium. Solicite seu orçamento pelo WhatsApp." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#06090F',
+              900: '#0B101B',
+              850: '#0F1624',
+              800: '#151F32',
+            },
+            cobalt: {
+              400: '#60A5FA',
+              500: '#3B82F6',
+              600: '#2563EB',
+              700: '#1D4ED8',
+            },
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          boxShadow: {
+            'blue-glow': '0 0 32px -6px rgba(37, 99, 235, 0.55)',
+            'card-hover': '0 20px 44px -18px rgba(37, 99, 235, 0.25)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html {
+      color-scheme: dark;
+    }
+
+    /* Subtle precision studio grid overlay */
+    .studio-grid {
+      background-image:
+        linear-gradient(to right, rgba(59, 130, 246, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(59, 130, 246, 0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+
+    /* Smooth scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Custom dark select arrow */
+    select.custom-select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2360A5FA' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      background-size: 1.125rem;
+    }
+  </style>
+</head>
+<body class="bg-obsidian-950 text-slate-100 font-sans antialiased selection:bg-cobalt-600 selection:text-white overflow-x-hidden">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 border-b border-slate-800/70 bg-obsidian-950/80 backdrop-blur-md transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#inicio" class="flex items-center gap-3 group focus:outline-none">
+        <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-cobalt-500 to-cobalt-700 flex items-center justify-center shadow-blue-glow ring-1 ring-cobalt-400/40 group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z" />
+            <path d="m3 7 9 5 9-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </span>
+        <div class="leading-none">
+          <span class="font-display font-extrabold tracking-tight text-lg text-white block">APEX <span class="text-cobalt-400">DETAIL</span></span>
+          <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-slate-400">Estética Automotiva</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Navegação principal">
+        <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
+        <a href="#avaliacoes" class="hover:text-white transition-colors">Avaliações</a>
+        <a href="#orcamento" class="hover:text-white transition-colors">Orçamento</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="hidden md:flex items-center gap-3">
+        <a
+          href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20meu%20ve%C3%ADculo."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white text-sm font-semibold px-4 py-2.5 transition-all shadow-blue-glow"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.83 9.83 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-800 bg-obsidian-900 text-slate-200 hover:border-cobalt-500/60 hover:text-white transition-colors"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+        <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800/80 bg-obsidian-950/95 backdrop-blur-xl px-5 py-5 space-y-4">
+      <nav class="flex flex-col space-y-3 text-base font-medium text-slate-200">
+        <a href="#servicos" class="mobile-nav-link py-1.5 hover:text-cobalt-400 transition-colors">Serviços</a>
+        <a href="#avaliacoes" class="mobile-nav-link py-1.5 hover:text-cobalt-400 transition-colors">Avaliações</a>
+        <a href="#orcamento" class="mobile-nav-link py-1.5 hover:text-cobalt-400 transition-colors">Orçamento</a>
+      </nav>
+      <a
+        href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20o%20meu%20ve%C3%ADculo."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white text-sm font-semibold px-4 py-3 transition-colors"
+      >
+        Falar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="inicio" class="relative min-h-[92vh] flex items-center pt-28 pb-20 lg:pt-32 lg:pb-24 overflow-hidden">
+      <!-- Studio Background Photo -->
+      <div class="absolute inset-0 z-0">
+        <img
+          src="./assets/hero-studio.jpg"
+          alt="Carro esportivo em estúdio de estética automotiva com iluminação LED e brilho espelhado"
+          class="w-full h-full object-cover object-center lg:object-[72%_center] scale-[1.01]"
+        />
+        <!-- Directional dark gradient scrim for crisp left typography while preserving right showcase -->
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950 via-obsidian-950/88 to-obsidian-950/35"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-transparent to-obsidian-950/60"></div>
+        <!-- Subtle ambient cobalt glow -->
+        <div class="absolute -left-24 top-1/3 w-96 h-96 rounded-full bg-cobalt-600/20 blur-[120px] pointer-events-none"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 w-full">
+        <div class="max-w-2xl">
+          <!-- Eyebrow -->
+          <div class="inline-flex items-center gap-2.5 rounded-full border border-cobalt-500/30 bg-cobalt-500/10 backdrop-blur-sm px-3.5 py-1.5 mb-7">
+            <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+            <span class="font-mono text-xs uppercase tracking-[0.16em] text-sky-300 font-medium">Estúdio Certificado · Padrão Showroom</span>
+          </div>
+
+          <!-- Strong Headline -->
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.75rem] leading-[1.08] tracking-tight text-white">
+            Brilho de salão.
+            <span class="block text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cobalt-400 to-cobalt-500 mt-1">
+              Proteção de nível cerâmico.
+            </span>
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="mt-6 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+            Elevamos a pintura e o interior do seu veículo ao estado de perfeição com correção técnica de verniz, vitrificação 9H e higienização de precisão em ambiente controlado.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Apex%20Detail%20e%20quero%20solicitar%20um%20or%C3%A7amento%20para%20meu%20carro."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-3 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-base px-7 py-4 transition-all shadow-blue-glow hover:-translate-y-0.5 ring-1 ring-cobalt-400/40"
+            >
+              <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.83 9.83 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+              </svg>
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+
+            <a
+              href="#orcamento"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/90 bg-obsidian-900/75 hover:bg-obsidian-800 hover:border-cobalt-500/60 backdrop-blur-sm text-slate-100 font-semibold text-base px-7 py-4 transition-all"
+            >
+              <span>Pedir Orçamento</span>
+              <svg class="w-4 h-4 text-cobalt-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Compact Metrics Bar -->
+          <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-3 gap-5 sm:gap-8 max-w-lg">
+            <div>
+              <p class="font-display font-bold text-2xl sm:text-3xl text-white">+1.400</p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">Veículos entregues</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-2xl sm:text-3xl text-white flex items-center gap-1.5">
+                4.9
+                <svg class="w-5 h-5 text-cobalt-400 fill-current" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z" />
+                </svg>
+              </p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">Avaliação Google</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-2xl sm:text-3xl text-white">3 Anos</p>
+              <p class="text-xs sm:text-sm text-slate-400 mt-1">Garantia cerâmica</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3 SERVICES SECTION ==================== -->
+    <section id="servicos" class="relative py-24 sm:py-28 border-t border-slate-800/70 studio-grid">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 font-semibold">Nossos Serviços</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.6rem] text-white mt-3 tracking-tight">
+              Engenharia estética para valorizar cada curva do seu carro.
+            </h2>
+          </div>
+          <p class="text-slate-400 text-base max-w-md leading-relaxed">
+            Protocolos técnicos certificados, insumos alemães e iluminação de inspeção dedicada para resultados duradouros.
+          </p>
+        </div>
+
+        <!-- 3 Service Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+          <!-- Service 01: Vitrificação Cerâmica 9H -->
+          <article class="reveal group rounded-2xl border border-slate-800/90 bg-obsidian-900/90 overflow-hidden flex flex-col transition-all duration-300 hover:border-cobalt-500/50 hover:shadow-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[16/10] overflow-hidden bg-obsidian-950">
+              <img
+                src="./assets/service-vitrificacao.jpg"
+                alt="Gotas hidrofóbicas sobre pintura preta vitrificada com proteção cerâmica 9H"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-obsidian-900/20 to-transparent"></div>
+              <div class="absolute top-4 left-4 flex items-center gap-2">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-obsidian-950/85 border border-cobalt-500/40 text-sky-300 backdrop-blur-sm">01</span>
+                <span class="font-mono text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-md bg-cobalt-600/90 text-white font-semibold">Mais Procurado</span>
+              </div>
+            </div>
+
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-white group-hover:text-sky-300 transition-colors">
+                Vitrificação Cerâmica 9H
+              </h3>
+              <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                Blindagem líquida de sílica que cria uma camada vítrea de altíssimo brilho, repelência extrema à água e proteção contra raios UV, seiva e chuva ácida.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Efeito hidrofóbico autolimpante</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Profundidade de cor e brilho espelhado</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Certificado de garantia de até 3 anos</span>
+                </li>
+              </ul>
+
+              <div class="mt-8 pt-5 border-t border-slate-800/80 flex items-center justify-between">
+                <span class="font-mono text-xs text-slate-400">Prazo médio: 24–48h</span>
+                <button
+                  type="button"
+                  data-select-service="Vitrificação Cerâmica 9H"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 hover:text-sky-300 transition-colors"
+                >
+                  <span>Orçar serviço</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 02: Polimento Técnico -->
+          <article class="reveal group rounded-2xl border border-slate-800/90 bg-obsidian-900/90 overflow-hidden flex flex-col transition-all duration-300 hover:border-cobalt-500/50 hover:shadow-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[16/10] overflow-hidden bg-obsidian-950">
+              <img
+                src="./assets/service-polimento.jpg"
+                alt="Especialista realizando polimento técnico em pintura automotiva escura sob luz de inspeção"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-obsidian-900/20 to-transparent"></div>
+              <div class="absolute top-4 left-4">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-obsidian-950/85 border border-cobalt-500/40 text-sky-300 backdrop-blur-sm">02</span>
+              </div>
+            </div>
+
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-white group-hover:text-sky-300 transition-colors">
+                Polimento Técnico
+              </h3>
+              <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                Correção de verniz em múltiplos estágios com leitura de espessura por micrômetro, eliminando riscos superficiais, hologramas e aspecto opaco com segurança.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Remoção de até 95% das marcas de lavagem</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Descontaminação ferrosa e química</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Acabamento de reflexo puro sem hologramas</span>
+                </li>
+              </ul>
+
+              <div class="mt-8 pt-5 border-t border-slate-800/80 flex items-center justify-between">
+                <span class="font-mono text-xs text-slate-400">Prazo médio: 1–2 dias</span>
+                <button
+                  type="button"
+                  data-select-service="Polimento Técnico"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 hover:text-sky-300 transition-colors"
+                >
+                  <span>Orçar serviço</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 03: Higienização Interna Premium -->
+          <article class="reveal group rounded-2xl border border-slate-800/90 bg-obsidian-900/90 overflow-hidden flex flex-col transition-all duration-300 hover:border-cobalt-500/50 hover:shadow-card-hover hover:-translate-y-1">
+            <div class="relative aspect-[16/10] overflow-hidden bg-obsidian-950">
+              <img
+                src="./assets/service-higienizacao.jpg"
+                alt="Interior de carro esportivo em couro escuro impecavelmente higienizado e hidratado"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-obsidian-900/20 to-transparent"></div>
+              <div class="absolute top-4 left-4">
+                <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-obsidian-950/85 border border-cobalt-500/40 text-sky-300 backdrop-blur-sm">03</span>
+              </div>
+            </div>
+
+            <div class="p-7 flex-1 flex flex-col">
+              <h3 class="font-display font-bold text-xl text-white group-hover:text-sky-300 transition-colors">
+                Higienização Interna Premium
+              </h3>
+              <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+                Restauração completa da cabine com limpeza detalhada de bancos em couro ou tecido, teto, carpetes e dutos, devolvendo o toque fosco original de fábrica.
+              </p>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Hidratação de couro com acabamento fosco</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Oxi-sanitização contra fungos e odores</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <svg class="w-4 h-4 text-cobalt-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Proteção UV para painel, console e plásticos</span>
+                </li>
+              </ul>
+
+              <div class="mt-8 pt-5 border-t border-slate-800/80 flex items-center justify-between">
+                <span class="font-mono text-xs text-slate-400">Prazo médio: 6–8 horas</span>
+                <button
+                  type="button"
+                  data-select-service="Higienização Interna Premium"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-cobalt-400 hover:text-sky-300 transition-colors"
+                >
+                  <span>Orçar serviço</span>
+                  <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLIENT REVIEWS SECTION ==================== -->
+    <section id="avaliacoes" class="relative py-24 sm:py-28 bg-obsidian-900/50 border-t border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <!-- Header & Rating Pill -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 reveal">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 font-semibold">Avaliações Verificadas</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-3 tracking-tight">
+              Quem exige perfeição recomenda.
+            </h2>
+          </div>
+
+          <div class="inline-flex items-center gap-4 rounded-2xl border border-slate-800 bg-obsidian-950/90 px-5 py-3.5 self-start md:self-auto">
+            <div>
+              <p class="font-display font-extrabold text-2xl text-white leading-none">4.9<span class="text-slate-500 text-base font-semibold">/5</span></p>
+              <p class="text-xs text-slate-400 mt-1">240+ avaliações</p>
+            </div>
+            <div class="h-9 w-px bg-slate-800"></div>
+            <div class="flex items-center gap-1 text-sky-400" aria-label="Nota 4.9 de 5 estrelas">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Review Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Review 1 -->
+          <figure class="reveal rounded-2xl border border-slate-800/90 bg-obsidian-950/90 p-7 flex flex-col justify-between hover:border-cobalt-500/40 transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-1 text-sky-400" aria-label="5 de 5 estrelas">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                </div>
+                <span class="font-mono text-[11px] text-cobalt-400 bg-cobalt-500/10 border border-cobalt-500/20 px-2.5 py-0.5 rounded-full">Vitrificação 9H</span>
+              </div>
+
+              <blockquote class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+                "Levei minha BMW 320i preta cheia de micro-riscos de lava-rápido. Entregaram com um reflexo absurdo, melhor do que quando tirei da concessionária. A água simplesmente escorre."
+              </blockquote>
+            </div>
+
+            <figcaption class="mt-7 pt-5 border-t border-slate-800/80 flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-full bg-cobalt-600/20 border border-cobalt-500/40 flex items-center justify-center font-display font-bold text-sm text-sky-300">
+                RM
+              </div>
+              <div>
+                <p class="font-semibold text-sm text-white">Ricardo Mendes</p>
+                <p class="text-xs text-slate-400">BMW 320i M Sport</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Review 2 -->
+          <figure class="reveal rounded-2xl border border-slate-800/90 bg-obsidian-950/90 p-7 flex flex-col justify-between hover:border-cobalt-500/40 transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-1 text-sky-400" aria-label="5 de 5 estrelas">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                </div>
+                <span class="font-mono text-[11px] text-cobalt-400 bg-cobalt-500/10 border border-cobalt-500/20 px-2.5 py-0.5 rounded-full">Polimento Técnico</span>
+              </div>
+
+              <blockquote class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+                "Atendimento transparente do começo ao fim. Mediram o verniz na minha frente, enviaram fotos de cada etapa pelo WhatsApp e cumpriram rigorosamente o prazo combinado."
+              </blockquote>
+            </div>
+
+            <figcaption class="mt-7 pt-5 border-t border-slate-800/80 flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-full bg-cobalt-600/20 border border-cobalt-500/40 flex items-center justify-center font-display font-bold text-sm text-sky-300">
+                CF
+              </div>
+              <div>
+                <p class="font-semibold text-sm text-white">Camila Ferreira</p>
+                <p class="text-xs text-slate-400">Audi Q3 Sportback</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Review 3 -->
+          <figure class="reveal rounded-2xl border border-slate-800/90 bg-obsidian-950/90 p-7 flex flex-col justify-between hover:border-cobalt-500/40 transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="flex items-center gap-1 text-sky-400" aria-label="5 de 5 estrelas">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.967a1 1 0 0 0 .95.69h4.172c.969 0 1.371 1.24.588 1.81l-3.375 2.452a1 1 0 0 0-.364 1.118l1.286 3.967c.3.921-.755 1.688-1.54 1.118l-3.375-2.452a1 1 0 0 0-1.175 0l-3.375 2.452c-.784.57-1.838-.197-1.539-1.118l1.285-3.967a1 1 0 0 0-.363-1.118L2.05 9.394c-.783-.57-.38-1.81.588-1.81h4.172a1 1 0 0 0 .95-.69l1.289-3.967Z"/></svg>
+                </div>
+                <span class="font-mono text-[11px] text-cobalt-400 bg-cobalt-500/10 border border-cobalt-500/20 px-2.5 py-0.5 rounded-full">Higienização</span>
+              </div>
+
+              <blockquote class="text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+                "Os bancos de couro estavam ressecados e com brilho engordurado. Voltaram foscos, macios e com cheiro neutro de carro zero. Capricho raro de encontrar hoje em dia."
+              </blockquote>
+            </div>
+
+            <figcaption class="mt-7 pt-5 border-t border-slate-800/80 flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-full bg-cobalt-600/20 border border-cobalt-500/40 flex items-center justify-center font-display font-bold text-sm text-sky-300">
+                LO
+              </div>
+              <div>
+                <p class="font-semibold text-sm text-white">Lucas Oliveira</p>
+                <p class="text-xs text-slate-400">Honda Civic Touring</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUOTE FORM SECTION ==================== -->
+    <section id="orcamento" class="relative py-24 sm:py-28 border-t border-slate-800/70 overflow-hidden">
+      <!-- Subtle bottom-right ambient glow -->
+      <div class="absolute right-0 bottom-0 w-[28rem] h-[28rem] rounded-full bg-cobalt-600/15 blur-[140px] pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+          <!-- Left Info Column -->
+          <div class="lg:col-span-5 reveal">
+            <span class="font-mono text-xs uppercase tracking-[0.2em] text-cobalt-400 font-semibold">Orçamento Rápido</span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-3 tracking-tight">
+              Pronto para transformar o visual do seu carro?
+            </h2>
+            <p class="mt-4 text-slate-400 text-base leading-relaxed">
+              Preencha os dados ao lado e receba uma estimativa personalizada direto no seu WhatsApp em poucos minutos, sem compromisso.
+            </p>
+
+            <div class="mt-9 space-y-5">
+              <div class="flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-cobalt-500/10 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">Resposta em até 15 minutos</h3>
+                  <p class="text-sm text-slate-400 mt-0.5">Atendimento direto com nossos especialistas de estética automotiva.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-cobalt-500/10 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">Diagnóstico gratuito no estúdio</h3>
+                  <p class="text-sm text-slate-400 mt-0.5">Inspeção de pintura com luz técnica antes de iniciar qualquer procedimento.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-cobalt-500/10 border border-cobalt-500/30 flex items-center justify-center text-cobalt-400 shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="font-semibold text-white text-sm">Seg a Sáb · 08h às 19h</h3>
+                  <p class="text-sm text-slate-400 mt-0.5">Estúdio climatizado com vagas cobertas e monitoramento 24h.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Form Card -->
+          <div class="lg:col-span-7 reveal">
+            <div class="relative rounded-2xl border border-slate-800 bg-obsidian-900/95 p-7 sm:p-10 shadow-2xl overflow-hidden">
+              <!-- Top blue laser accent -->
+              <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-cobalt-700 via-cobalt-400 to-sky-400"></div>
+
+              <div class="mb-7">
+                <h3 class="font-display font-bold text-2xl text-white">Solicite seu orçamento</h3>
+                <p class="text-sm text-slate-400 mt-1">Informe seus dados e escolha o serviço desejado.</p>
+              </div>
+
+              <form id="quote-form" class="space-y-5" novalidate>
+                <!-- Nome -->
+                <div>
+                  <label for="nome" class="block text-sm font-medium text-slate-200 mb-2">
+                    Nome completo <span class="text-cobalt-400">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    required
+                    autocomplete="name"
+                    placeholder="Ex: Matheus Vinicius"
+                    class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                  />
+                  <p id="error-nome" class="hidden mt-1.5 text-xs text-rose-400">Por favor, informe seu nome.</p>
+                </div>
+
+                <!-- WhatsApp -->
+                <div>
+                  <label for="whatsapp" class="block text-sm font-medium text-slate-200 mb-2">
+                    WhatsApp <span class="text-cobalt-400">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="whatsapp"
+                    name="whatsapp"
+                    required
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    maxlength="15"
+                    placeholder="(11) 99999-9999"
+                    class="w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 text-sm text-white placeholder-slate-500 focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                  />
+                  <p id="error-whatsapp" class="hidden mt-1.5 text-xs text-rose-400">Informe um número de WhatsApp válido com DDD.</p>
+                </div>
+
+                <!-- Tipo de Serviço -->
+                <div>
+                  <label for="servico" class="block text-sm font-medium text-slate-200 mb-2">
+                    Tipo de Serviço <span class="text-cobalt-400">*</span>
+                  </label>
+                  <select
+                    id="servico"
+                    name="servico"
+                    required
+                    class="custom-select w-full rounded-xl border border-slate-700/80 bg-obsidian-950 px-4 py-3.5 pr-11 text-sm text-white focus:border-cobalt-500 focus:ring-2 focus:ring-cobalt-500/30 focus:outline-none transition-all"
+                  >
+                    <option value="" disabled selected class="text-slate-500">Selecione o serviço desejado...</option>
+                    <option value="Vitrificação Cerâmica 9H">Vitrificação Cerâmica 9H</option>
+                    <option value="Polimento Técnico">Polimento Técnico</option>
+                    <option value="Higienização Interna Premium">Higienização Interna Premium</option>
+                    <option value="Combo Completo (Polimento + Vitrificação)">Combo Completo (Polimento + Vitrificação)</option>
+                    <option value="Avaliação Personalizada">Outro / Avaliação Personalizada</option>
+                  </select>
+                  <p id="error-servico" class="hidden mt-1.5 text-xs text-rose-400">Selecione o tipo de serviço para continuar.</p>
+                </div>
+
+                <!-- Submit -->
+                <div class="pt-2">
+                  <button
+                    type="submit"
+                    class="w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-500 text-white font-semibold text-base px-6 py-4 transition-all shadow-blue-glow hover:-translate-y-0.5 ring-1 ring-cobalt-400/40"
+                  >
+                    <span>Enviar Pedido de Orçamento</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="22" y1="2" x2="11" y2="13" />
+                      <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                  </button>
+                  <p class="mt-3 text-center text-xs text-slate-500">
+                    Seus dados são usados exclusivamente para o envio do orçamento.
+                  </p>
+                </div>
+              </form>
+
+              <!-- Form Confirmation Feedback -->
+              <div id="form-success" class="hidden mt-6 rounded-xl border border-cobalt-500/40 bg-cobalt-500/10 p-5">
+                <div class="flex items-start gap-3.5">
+                  <span class="w-8 h-8 rounded-full bg-cobalt-600/30 border border-cobalt-400/40 flex items-center justify-center text-sky-300 shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </span>
+                  <div class="flex-1">
+                    <h4 class="font-display font-bold text-white text-base">Orçamento pronto para envio!</h4>
+                    <p id="success-summary" class="text-sm text-slate-300 mt-1 leading-relaxed"></p>
+                    <a
+                      id="success-wa-link"
+                      href="#"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mt-4 inline-flex items-center gap-2 rounded-lg bg-cobalt-600 hover:bg-cobalt-500 text-white text-sm font-semibold px-4 py-2.5 transition-colors"
+                    >
+                      <span>Abrir conversa no WhatsApp</span>
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                        <polyline points="15 3 21 3 21 9" />
+                        <line x1="10" y1="14" x2="21" y2="3" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-800/80 bg-obsidian-950 py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <span class="w-8 h-8 rounded-lg bg-cobalt-600/20 border border-cobalt-500/40 flex items-center justify-center text-cobalt-400">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z" />
+            <path d="m3 7 9 5 9-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </span>
+        <span class="font-display font-bold text-sm text-white tracking-tight">APEX <span class="text-cobalt-400">DETAIL</span></span>
+      </div>
+
+      <div class="flex items-center gap-6 text-xs text-slate-400">
+        <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
+        <a href="#avaliacoes" class="hover:text-white transition-colors">Avaliações</a>
+        <a href="#orcamento" class="hover:text-white transition-colors">Orçamento</a>
+      </div>
+
+      <p class="text-xs text-slate-500">
+        &copy; <span id="current-year"></span> Apex Detail Estética Automotiva. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20servi%C3%A7os%20da%20Apex%20Detail."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Conversar pelo WhatsApp"
+    class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-cobalt-600 hover:bg-cobalt-500 text-white flex items-center justify-center shadow-blue-glow ring-1 ring-sky-400/50 transition-transform hover:scale-105"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.83 9.83 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+    </svg>
+  </a>
+
+  <!-- ==================== INTERACTIVE SCRIPT ==================== -->
+  <script>
+    // Numero do WhatsApp do estudio (substitua pelo numero real com DDI + DDD)
+    const STUDIO_WHATSAPP = '5511999999999';
+
+    // Dynamic year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    menuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isHidden));
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // Quick-select service from service cards -> scroll to form
+    const servicoSelect = document.getElementById('servico');
+    const orcamentoSection = document.getElementById('orcamento');
+
+    document.querySelectorAll('[data-select-service]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const chosen = btn.getAttribute('data-select-service');
+        servicoSelect.value = chosen;
+        document.getElementById('error-servico').classList.add('hidden');
+        orcamentoSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        servicoSelect.classList.add('ring-2', 'ring-cobalt-400', 'border-cobalt-400');
+        setTimeout(() => {
+          servicoSelect.classList.remove('ring-2', 'ring-cobalt-400', 'border-cobalt-400');
+        }, 1200);
+      });
+    });
+
+    // Brazilian WhatsApp phone mask
+    const whatsappInput = document.getElementById('whatsapp');
+    whatsappInput.addEventListener('input', (e) => {
+      let digits = e.target.value.replace(/\D/g, '').slice(0, 11);
+      if (digits.length > 6) {
+        digits = `(${digits.slice(0, 2)}) ${digits.slice(2, 7)}-${digits.slice(7)}`;
+      } else if (digits.length > 2) {
+        digits = `(${digits.slice(0, 2)}) ${digits.slice(2)}`;
+      } else if (digits.length > 0) {
+        digits = `(${digits}`;
+      }
+      e.target.value = digits;
+    });
+
+    // Quote Form Validation & WhatsApp Integration
+    const form = document.getElementById('quote-form');
+    const nomeInput = document.getElementById('nome');
+    const successBox = document.getElementById('form-success');
+    const successSummary = document.getElementById('success-summary');
+    const successWaLink = document.getElementById('success-wa-link');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const nome = nomeInput.value.trim();
+      const whatsapp = whatsappInput.value.trim();
+      const digitsOnly = whatsapp.replace(/\D/g, '');
+      const servico = servicoSelect.value;
+
+      let isValid = true;
+
+      if (nome.length < 2) {
+        document.getElementById('error-nome').classList.remove('hidden');
+        isValid = false;
+      } else {
+        document.getElementById('error-nome').classList.add('hidden');
+      }
+
+      if (digitsOnly.length < 10) {
+        document.getElementById('error-whatsapp').classList.remove('hidden');
+        isValid = false;
+      } else {
+        document.getElementById('error-whatsapp').classList.add('hidden');
+      }
+
+      if (!servico) {
+        document.getElementById('error-servico').classList.remove('hidden');
+        isValid = false;
+      } else {
+        document.getElementById('error-servico').classList.add('hidden');
+      }
+
+      if (!isValid) return;
+
+      const message = `Olá, equipe Apex Detail! Meu nome é ${nome} (WhatsApp: ${whatsapp}) e gostaria de um orçamento para: ${servico}.`;
+      const waUrl = `https://wa.me/${STUDIO_WHATSAPP}?text=${encodeURIComponent(message)}`;
+
+      successSummary.textContent = `${nome}, recebemos seu interesse em "${servico}". Clique abaixo para finalizar o envio direto no WhatsApp do estúdio.`;
+      successWaLink.href = waUrl;
+      successBox.classList.remove('hidden');
+      successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    // Scroll Reveal Observer
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+  </script>
+</body>
+</html>
